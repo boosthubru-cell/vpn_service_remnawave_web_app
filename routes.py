@@ -1,0 +1,1 @@
+BOT_WEB_APP_ENDPOINT = "/user_subscription"
